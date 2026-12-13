@@ -1,0 +1,11 @@
+{
+  "name": "quiz-platform",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev --prefix client\"",
+    "install:all": "npm install  && npm install --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

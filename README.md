@@ -1,3 +1,23 @@
+# Quiz Platform
+
+MVP : каталог квизов, аутентификация, прохождение с проверкой на сервере.
+
+## Стек
+
+- Frontend: React 18 + Vite (JavaScript/JSX)
+- Backend: Node.js + Express
+- БД: PostgreSQL + Prisma
+- Auth: JWT
+
+## Запуск
+
+1. `npm run install:all`
+2. Скопируй `.env.example` → `.env` в `server/` и `client/`
+3. `npx prisma migrate dev` в `server/`
+4. `npm run dev`
+
+## Структура проекта
+
 quiz-platform/
 ├── client/ # React (Vite + JS + JSX)
 ├── server/ # Node.js (Express + JS)

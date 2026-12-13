@@ -1,0 +1,1016 @@
+[
+  {
+    "id": "q1",
+    "title": "Основы JavaScript",
+    "description": "Проверь свои знания JavaScript: от базовых типов данных до массивов, функций и замыканий.",
+    "category": "Frontend",
+    "difficulty": "Начальный",
+    "duration": 5,
+    "icon": "⚡",
+    "tags": ["JavaScript", "Основы", "Программирование"],
+    "questions": [
+      {
+        "id": "q1-1",
+        "text": "Что вернёт typeof null?",
+        "options": [
+          { "id": "a", "text": "\"null\"" },
+          { "id": "b", "text": "\"object\"", "isCorrect": true },
+          { "id": "c", "text": "\"undefined\"" },
+          { "id": "d", "text": "\"number\"" }
+        ]
+      },
+      {
+        "id": "q1-2",
+        "text": "Какой метод добавляет элемент в конец массива?",
+        "options": [
+          { "id": "a", "text": "push()", "isCorrect": true },
+          { "id": "b", "text": "pop()" },
+          { "id": "c", "text": "shift()" },
+          { "id": "d", "text": "unshift()" }
+        ]
+      },
+      {
+        "id": "q1-3",
+        "text": "Что такое замыкание (closure)?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Функция, запоминающая лексическое окружение",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Способ закрыть браузер" },
+          { "id": "c", "text": "Цикл for" },
+          { "id": "d", "text": "Тип данных" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "title": "Основы React",
+    "description": "Познакомься с компонентами, хуками, состоянием и принципами построения React-приложений.",
+    "category": "Frontend",
+    "difficulty": "Начальный",
+    "duration": 5,
+    "icon": "⚛️",
+    "tags": ["React", "Hooks", "Компоненты"],
+    "questions": [
+      {
+        "id": "q2-1",
+        "text": "Какой хук используется для побочных эффектов?",
+        "options": [
+          { "id": "a", "text": "useState" },
+          { "id": "b", "text": "useEffect", "isCorrect": true },
+          { "id": "c", "text": "useContext" },
+          { "id": "d", "text": "useReducer" }
+        ]
+      },
+      {
+        "id": "q2-2",
+        "text": "Что возвращает useState?",
+        "options": [
+          { "id": "a", "text": "Только значение" },
+          { "id": "b", "text": "Массив [значение, сеттер]", "isCorrect": true },
+          { "id": "c", "text": "Объект" },
+          { "id": "d", "text": "Функцию" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "title": "Основы Node.js",
+    "description": "Изучи основы серверной разработки: модули, npm, HTTP-серверы и асинхронную работу Node.js.",
+    "category": "Backend",
+    "difficulty": "Средний",
+    "duration": 7,
+    "icon": "🟢",
+    "tags": ["Node.js", "Backend", "npm", "Сервер"],
+    "questions": [
+      {
+        "id": "q3-1",
+        "text": "Что такое npm?",
+        "options": [
+          { "id": "a", "text": "Менеджер пакетов", "isCorrect": true },
+          { "id": "b", "text": "Фреймворк" },
+          { "id": "c", "text": "База данных" },
+          { "id": "d", "text": "Язык программирования" }
+        ]
+      },
+      {
+        "id": "q3-2",
+        "text": "Какой модуль Node.js позволяет создавать HTTP-сервер?",
+        "options": [
+          { "id": "a", "text": "http", "isCorrect": true },
+          { "id": "b", "text": "fs" },
+          { "id": "c", "text": "path" },
+          { "id": "d", "text": "os" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "title": "CSS и вёрстка",
+    "description": "Проверь навыки стилизации интерфейсов, работы с Flexbox, Grid и основными CSS-свойствами.",
+    "category": "Frontend",
+    "difficulty": "Начальный",
+    "duration": 5,
+    "icon": "🎨",
+    "tags": ["CSS", "Flexbox", "Grid", "Вёрстка"],
+    "questions": [
+      {
+        "id": "q4-1",
+        "text": "Какое свойство включает Flexbox?",
+        "options": [
+          { "id": "a", "text": "display: flex", "isCorrect": true },
+          { "id": "b", "text": "position: flex" },
+          { "id": "c", "text": "flex: on" },
+          { "id": "d", "text": "layout: flex" }
+        ]
+      },
+      {
+        "id": "q4-2",
+        "text": "Что делает box-sizing: border-box?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Включает padding и border в ширину элемента",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Убирает границы" },
+          { "id": "c", "text": "Делает элемент круглым" },
+          { "id": "d", "text": "Добавляет тень" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "title": "HTML5",
+    "description": "Разберись в структуре веб-страниц, семантических элементах и назначении HTML-атрибутов.",
+    "category": "Frontend",
+    "difficulty": "Начальный",
+    "duration": 4,
+    "icon": "🌐",
+    "tags": ["HTML5", "Семантика", "Веб-разработка"],
+    "questions": [
+      {
+        "id": "q5-1",
+        "text": "Какой тег обозначает основной контент страницы?",
+        "options": [
+          { "id": "a", "text": "<main>", "isCorrect": true },
+          { "id": "b", "text": "<div>" },
+          { "id": "c", "text": "<body>" },
+          { "id": "d", "text": "<section>" }
+        ]
+      },
+      {
+        "id": "q5-2",
+        "text": "Что делает атрибут alt у изображения?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Задаёт альтернативный текст",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Меняет размер" },
+          { "id": "c", "text": "Добавляет ссылку" },
+          { "id": "d", "text": "Ускоряет загрузку" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "title": "Git",
+    "description": "Освой базовые команды Git, управление ветками, создание коммитов и совместную работу над проектами.",
+    "category": "Инструменты",
+    "difficulty": "Средний",
+    "duration": 6,
+    "icon": "🔀",
+    "tags": ["Git", "GitHub", "Контроль версий"],
+    "questions": [
+      {
+        "id": "q6-1",
+        "text": "Какая команда создаёт новую ветку?",
+        "options": [
+          { "id": "a", "text": "git branch", "isCorrect": true },
+          { "id": "b", "text": "git new" },
+          { "id": "c", "text": "git fork" },
+          { "id": "d", "text": "git split" }
+        ]
+      },
+      {
+        "id": "q6-2",
+        "text": "Что делает команда git pull?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Забирает изменения и сливает их",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Отправляет изменения" },
+          { "id": "c", "text": "Удаляет ветку" },
+          { "id": "d", "text": "Создаёт коммит" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "title": "SQL и базы данных",
+    "description": "Проверь знания реляционных баз данных, SQL-запросов, объединения таблиц и индексов.",
+    "category": "Базы данных",
+    "difficulty": "Средний",
+    "duration": 7,
+    "icon": "🗄️",
+    "tags": ["SQL", "PostgreSQL", "Базы данных"],
+    "questions": [
+      {
+        "id": "q7-1",
+        "text": "Какой оператор используется для выборки данных из таблицы?",
+        "options": [
+          { "id": "a", "text": "SELECT", "isCorrect": true },
+          { "id": "b", "text": "GET" },
+          { "id": "c", "text": "FETCH" },
+          { "id": "d", "text": "QUERY" }
+        ]
+      },
+      {
+        "id": "q7-2",
+        "text": "Что делает INNER JOIN?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Возвращает только совпадающие строки из обеих таблиц",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Возвращает все строки" },
+          { "id": "c", "text": "Удаляет таблицы" },
+          { "id": "d", "text": "Создаёт индекс" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q8",
+    "title": "HTTP и сети",
+    "description": "Изучи принципы взаимодействия клиента и сервера, HTTP-методы, статус-коды и заголовки запросов.",
+    "category": "Backend",
+    "difficulty": "Средний",
+    "duration": 6,
+    "icon": "🔗",
+    "tags": ["HTTP", "API", "Сети"],
+    "questions": [
+      {
+        "id": "q8-1",
+        "text": "Какой HTTP-код означает «Not Found»?",
+        "options": [
+          { "id": "a", "text": "404", "isCorrect": true },
+          { "id": "b", "text": "200" },
+          { "id": "c", "text": "500" },
+          { "id": "d", "text": "301" }
+        ]
+      },
+      {
+        "id": "q8-2",
+        "text": "Какой HTTP-метод обычно используется для создания ресурса?",
+        "options": [
+          { "id": "a", "text": "POST", "isCorrect": true },
+          { "id": "b", "text": "GET" },
+          { "id": "c", "text": "DELETE" },
+          { "id": "d", "text": "HEAD" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q9",
+    "title": "Алгоритмы",
+    "description": "Проверь логическое мышление и понимание алгоритмической сложности, поиска и структур данных.",
+    "category": "Computer Science",
+    "difficulty": "Продвинутый",
+    "duration": 10,
+    "icon": "🧠",
+    "tags": ["Алгоритмы", "Big O", "Структуры данных"],
+    "questions": [
+      {
+        "id": "q9-1",
+        "text": "Какая временная сложность у бинарного поиска в отсортированном массиве?",
+        "options": [
+          { "id": "a", "text": "O(log n)", "isCorrect": true },
+          { "id": "b", "text": "O(n)" },
+          { "id": "c", "text": "O(n²)" },
+          { "id": "d", "text": "O(1)" }
+        ]
+      },
+      {
+        "id": "q9-2",
+        "text": "Какая структура данных работает по принципу FIFO?",
+        "options": [
+          { "id": "a", "text": "Очередь", "isCorrect": true },
+          { "id": "b", "text": "Стек" },
+          { "id": "c", "text": "Дерево" },
+          { "id": "d", "text": "Граф" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "title": "Python",
+    "description": "Познакомься с синтаксисом Python, функциями, типами данных и возможностями стандартной библиотеки.",
+    "category": "Backend",
+    "difficulty": "Начальный",
+    "duration": 5,
+    "icon": "🐍",
+    "tags": ["Python", "Синтаксис", "Программирование"],
+    "questions": [
+      {
+        "id": "q10-1",
+        "text": "Как объявить функцию в Python?",
+        "options": [
+          { "id": "a", "text": "def", "isCorrect": true },
+          { "id": "b", "text": "function" },
+          { "id": "c", "text": "fun" },
+          { "id": "d", "text": "fn" }
+        ]
+      },
+      {
+        "id": "q10-2",
+        "text": "Какой из перечисленных типов данных является неизменяемым?",
+        "options": [
+          { "id": "a", "text": "tuple", "isCorrect": true },
+          { "id": "b", "text": "list" },
+          { "id": "c", "text": "dict" },
+          { "id": "d", "text": "set" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "title": "TypeScript",
+    "description": "Типы и интерфейсы",
+    "category": "Frontend",
+    "questions": [
+      {
+        "id": "q11-1",
+        "text": "Какой тип означает «может быть null»?",
+        "options": [
+          { "id": "a", "text": "T | null", "isCorrect": true },
+          { "id": "b", "text": "T?" },
+          { "id": "c", "text": "nullable T" },
+          { "id": "d", "text": "T!" }
+        ]
+      },
+      {
+        "id": "q11-2",
+        "text": "Что делает ключевое слово interface?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Описывает структуру объекта",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Создаёт класс" },
+          { "id": "c", "text": "Импортирует модуль" },
+          { "id": "d", "text": "Запускает цикл" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "title": "Docker",
+    "description": "Контейнеры и образы",
+    "category": "DevOps",
+    "questions": [
+      {
+        "id": "q12-1",
+        "text": "Что такое Dockerfile?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Инструкция для сборки образа",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Запущенный контейнер" },
+          { "id": "c", "text": "Реестр образов" },
+          { "id": "d", "text": "Сетевой драйвер" }
+        ]
+      },
+      {
+        "id": "q12-2",
+        "text": "Какая команда запускает контейнер?",
+        "options": [
+          { "id": "a", "text": "docker run", "isCorrect": true },
+          { "id": "b", "text": "docker start-image" },
+          { "id": "c", "text": "docker build-run" },
+          { "id": "d", "text": "docker exec-image" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "title": "Linux",
+    "description": "Команды и файловая система",
+    "category": "DevOps",
+    "questions": [
+      {
+        "id": "q13-1",
+        "text": "Какая команда показывает список файлов?",
+        "options": [
+          { "id": "a", "text": "ls", "isCorrect": true },
+          { "id": "b", "text": "cd" },
+          { "id": "c", "text": "pwd" },
+          { "id": "d", "text": "rm" }
+        ]
+      },
+      {
+        "id": "q13-2",
+        "text": "Что делает chmod +x file?",
+        "options": [
+          { "id": "a", "text": "Делает файл исполняемым", "isCorrect": true },
+          { "id": "b", "text": "Удаляет файл" },
+          { "id": "c", "text": "Копирует файл" },
+          { "id": "d", "text": "Открывает файл" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "title": "Безопасность веб-приложений",
+    "description": "XSS, CSRF, SQL-инъекции",
+    "category": "Безопасность",
+    "questions": [
+      {
+        "id": "q14-1",
+        "text": "Что такое XSS?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Внедрение скриптов на страницу",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Атака на базу данных" },
+          { "id": "c", "text": "Подбор пароля" },
+          { "id": "d", "text": "Перехват трафика" }
+        ]
+      },
+      {
+        "id": "q14-2",
+        "text": "Как защититься от SQL-инъекций?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Использовать параметризованные запросы",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Скрыть имя таблицы" },
+          { "id": "c", "text": "Отключить БД" },
+          { "id": "d", "text": "Использовать HTTP" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "title": "REST API",
+    "description": "Принципы и статусы",
+    "category": "Backend",
+    "questions": [
+      {
+        "id": "q15-1",
+        "text": "Какой метод обновляет ресурс полностью?",
+        "options": [
+          { "id": "a", "text": "PUT", "isCorrect": true },
+          { "id": "b", "text": "PATCH" },
+          { "id": "c", "text": "POST" },
+          { "id": "d", "text": "GET" }
+        ]
+      },
+      {
+        "id": "q15-2",
+        "text": "Что означает код 201?",
+        "options": [
+          { "id": "a", "text": "Ресурс создан", "isCorrect": true },
+          { "id": "b", "text": "Ошибка сервера" },
+          { "id": "c", "text": "Не найдено" },
+          { "id": "d", "text": "Перенаправление" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "title": "Асинхронный JavaScript",
+    "description": "Promise, async/await",
+    "category": "Frontend",
+    "questions": [
+      {
+        "id": "q16-1",
+        "text": "Что возвращает async-функция?",
+        "options": [
+          { "id": "a", "text": "Promise", "isCorrect": true },
+          { "id": "b", "text": "undefined" },
+          { "id": "c", "text": "Число" },
+          { "id": "d", "text": "Callback" }
+        ]
+      },
+      {
+        "id": "q16-2",
+        "text": "Что делает await?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Приостанавливает выполнение до резолва Promise",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Блокирует поток" },
+          { "id": "c", "text": "Создаёт таймер" },
+          { "id": "d", "text": "Отправляет запрос" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q17",
+    "title": "ООП",
+    "description": "Классы, наследование, инкапсуляция",
+    "category": "Computer Science",
+    "questions": [
+      {
+        "id": "q17-1",
+        "text": "Что такое инкапсуляция?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Скрытие внутренней реализации",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Создание объектов" },
+          { "id": "c", "text": "Наследование методов" },
+          { "id": "d", "text": "Перегрузка операторов" }
+        ]
+      },
+      {
+        "id": "q17-2",
+        "text": "Что позволяет наследование?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Переиспользовать поведение родителя",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Удалять классы" },
+          { "id": "c", "text": "Ускорять код" },
+          { "id": "d", "text": "Создавать БД" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q18",
+    "title": "Функциональное программирование",
+    "description": "Чистые функции, map/filter/reduce",
+    "category": "Computer Science",
+    "questions": [
+      {
+        "id": "q18-1",
+        "text": "Что такое чистая функция?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Без побочных эффектов и с предсказуемым результатом",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Функция без параметров" },
+          { "id": "c", "text": "Функция без return" },
+          { "id": "d", "text": "Асинхронная функция" }
+        ]
+      },
+      {
+        "id": "q18-2",
+        "text": "Что делает reduce?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Сворачивает массив в одно значение",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Фильтрует элементы" },
+          { "id": "c", "text": "Сортирует массив" },
+          { "id": "d", "text": "Удаляет дубли" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q19",
+    "title": "Тестирование",
+    "description": "Unit, integration, e2e",
+    "category": "Computer Science",
+    "questions": [
+      {
+        "id": "q19-1",
+        "text": "Что такое unit-тест?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Проверка отдельной функции/модуля",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Проверка всего приложения" },
+          { "id": "c", "text": "Ручное тестирование" },
+          { "id": "d", "text": "Нагрузочный тест" }
+        ]
+      },
+      {
+        "id": "q19-2",
+        "text": "Что проверяет e2e-тест?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Сценарий пользователя целиком",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Только функции" },
+          { "id": "c", "text": "Только API" },
+          { "id": "d", "text": "Только вёрстку" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q20",
+    "title": "Nginx и деплой",
+    "description": "Reverse proxy, SSL, конфиги",
+    "category": "DevOps",
+    "questions": [
+      {
+        "id": "q20-1",
+        "text": "Что такое reverse proxy?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Сервер, принимающий запросы и перенаправляющий их внутрь",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Клиентский прокси" },
+          { "id": "c", "text": "Тип базы данных" },
+          { "id": "d", "text": "Протокол передачи" }
+        ]
+      },
+      {
+        "id": "q20-2",
+        "text": "Что делает Let's Encrypt?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Выдаёт бесплатные SSL-сертификаты",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Хостит сайты" },
+          { "id": "c", "text": "Сжимает изображения" },
+          { "id": "d", "text": "Кэширует запросы" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q21",
+    "title": "React Router",
+    "description": "Маршрутизация в SPA",
+    "category": "Frontend",
+    "questions": [
+      {
+        "id": "q21-1",
+        "text": "Какой компонент задаёт маршрут?",
+        "options": [
+          { "id": "a", "text": "Route", "isCorrect": true },
+          { "id": "b", "text": "Link" },
+          { "id": "c", "text": "Router" },
+          { "id": "d", "text": "Switch" }
+        ]
+      },
+      {
+        "id": "q21-2",
+        "text": "Что делает useParams?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Возвращает параметры из URL",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Меняет URL" },
+          { "id": "c", "text": "Перезагружает страницу" },
+          { "id": "d", "text": "Создаёт ссылку" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q22",
+    "title": "Стейт-менеджмент",
+    "description": "Context, Redux, Zustand",
+    "category": "Frontend",
+    "questions": [
+      {
+        "id": "q22-1",
+        "text": "Для чего используют Context в React?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Передача данных через дерево без пропсов",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Замена CSS" },
+          { "id": "c", "text": "Работа с БД" },
+          { "id": "d", "text": "Стилизация" }
+        ]
+      },
+      {
+        "id": "q22-2",
+        "text": "Что такое глобальное состояние?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Данные, доступные во всём приложении",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Локальные переменные функции" },
+          { "id": "c", "text": "Стили страницы" },
+          { "id": "d", "text": "Переменные окружения" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q23",
+    "title": "JWT и авторизация",
+    "description": "Токены, сессии, безопасность",
+    "category": "Безопасность",
+    "questions": [
+      {
+        "id": "q23-1",
+        "text": "Из чего состоит JWT?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Header, Payload, Signature",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Только пароль" },
+          { "id": "c", "text": "ID и ключ" },
+          { "id": "d", "text": "Сертификат и домен" }
+        ]
+      },
+      {
+        "id": "q23-2",
+        "text": "Где безопаснее хранить refresh-токен в браузере?",
+        "options": [
+          { "id": "a", "text": "В httpOnly cookie", "isCorrect": true },
+          { "id": "b", "text": "В localStorage" },
+          { "id": "c", "text": "В URL" },
+          { "id": "d", "text": "В глобальной переменной" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q24",
+    "title": "Regex",
+    "description": "Регулярные выражения",
+    "category": "Инструменты",
+    "questions": [
+      {
+        "id": "q24-1",
+        "text": "Что означает \\d в регулярке?",
+        "options": [
+          { "id": "a", "text": "Цифру", "isCorrect": true },
+          { "id": "b", "text": "Букву d" },
+          { "id": "c", "text": "Пробел" },
+          { "id": "d", "text": "Символ подчёркивания" }
+        ]
+      },
+      {
+        "id": "q24-2",
+        "text": "Что делает квантификатор *?",
+        "options": [
+          { "id": "a", "text": "Ноль или более повторений", "isCorrect": true },
+          { "id": "b", "text": "Ровно одно" },
+          { "id": "c", "text": "Одно или более" },
+          { "id": "d", "text": "Ноль или одно" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q25",
+    "title": "Webpack и Vite",
+    "description": "Сборка фронтенда",
+    "category": "Инструменты",
+    "questions": [
+      {
+        "id": "q25-1",
+        "text": "Зачем нужен бандлер?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Объединяет модули в готовые файлы для браузера",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Заменяет HTML" },
+          { "id": "c", "text": "Работает с БД" },
+          { "id": "d", "text": "Хостит сайт" }
+        ]
+      },
+      {
+        "id": "q25-2",
+        "text": "Чем Vite отличается от Webpack?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Использует ESM в dev-режиме для быстрого старта",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Не умеет собирать React" },
+          { "id": "c", "text": "Только для Node.js" },
+          { "id": "d", "text": "Не поддерживает CSS" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q26",
+    "title": "PostgreSQL",
+    "description": "Реляционная БД и её особенности",
+    "category": "Базы данных",
+    "questions": [
+      {
+        "id": "q26-1",
+        "text": "Что такое первичный ключ?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Уникальный идентификатор строки",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Индекс" },
+          { "id": "c", "text": "Внешняя таблица" },
+          { "id": "d", "text": "Триггер" }
+        ]
+      },
+      {
+        "id": "q26-2",
+        "text": "Что делает индекс?",
+        "options": [
+          { "id": "a", "text": "Ускоряет поиск по столбцу", "isCorrect": true },
+          { "id": "b", "text": "Удаляет данные" },
+          { "id": "c", "text": "Создаёт таблицу" },
+          { "id": "d", "text": "Бэкапит БД" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q27",
+    "title": "MongoDB и NoSQL",
+    "description": "Документные БД",
+    "category": "Базы данных",
+    "questions": [
+      {
+        "id": "q27-1",
+        "text": "Что такое документ в MongoDB?",
+        "options": [
+          { "id": "a", "text": "JSON-подобная запись", "isCorrect": true },
+          { "id": "b", "text": "Строка таблицы" },
+          { "id": "c", "text": "Индекс" },
+          { "id": "d", "text": "Схема" }
+        ]
+      },
+      {
+        "id": "q27-2",
+        "text": "Чем NoSQL отличается от SQL?",
+        "options": [
+          { "id": "a", "text": "Не требует жёсткой схемы", "isCorrect": true },
+          { "id": "b", "text": "Не хранит данные" },
+          { "id": "c", "text": "Не поддерживает индексы" },
+          { "id": "d", "text": "Только для файлов" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q28",
+    "title": "Общие IT-знания",
+    "description": "Базовые концепции",
+    "category": "Computer Science",
+    "questions": [
+      {
+        "id": "q28-1",
+        "text": "Что такое API?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Интерфейс для взаимодействия между программами",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "База данных" },
+          { "id": "c", "text": "Язык программирования" },
+          { "id": "d", "text": "Тип сервера" }
+        ]
+      },
+      {
+        "id": "q28-2",
+        "text": "Что такое репозиторий?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Хранилище кода и его истории",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Сервер" },
+          { "id": "c", "text": "База данных" },
+          { "id": "d", "text": "Фреймворк" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q29",
+    "title": "GitHub и CI/CD",
+    "description": "Workflow, Actions",
+    "category": "DevOps",
+    "questions": [
+      {
+        "id": "q29-1",
+        "text": "Что такое pull request?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Запрос на слияние изменений",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Команда git pull" },
+          { "id": "c", "text": "Создание репозитория" },
+          { "id": "d", "text": "Удаление ветки" }
+        ]
+      },
+      {
+        "id": "q29-2",
+        "text": "Что делает GitHub Actions?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Автоматизирует сборку, тесты и деплой",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Хранит код" },
+          { "id": "c", "text": "Создаёт сайты" },
+          { "id": "d", "text": "Управляет БД" }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "q30",
+    "title": "Архитектура приложений",
+    "description": "Монолит, микросервисы, слои",
+    "category": "Computer Science",
+    "questions": [
+      {
+        "id": "q30-1",
+        "text": "Что такое монолит?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Единое приложение со всеми модулями",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Набор микросервисов" },
+          { "id": "c", "text": "Только база данных" },
+          { "id": "d", "text": "Только фронтенд" }
+        ]
+      },
+      {
+        "id": "q30-2",
+        "text": "Что такое микросервисы?",
+        "options": [
+          {
+            "id": "a",
+            "text": "Несколько независимых сервисов, взаимодействующих по сети",
+            "isCorrect": true
+          },
+          { "id": "b", "text": "Один большой сервис" },
+          { "id": "c", "text": "Библиотека компонентов" },
+          { "id": "d", "text": "Тип базы данных" }
+        ]
+      }
+    ]
+  }
+]
