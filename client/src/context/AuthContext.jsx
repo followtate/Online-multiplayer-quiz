@@ -1,50 +1,49 @@
-import { createContext, useContext, useState } from "react";
-import * as storage from "../lib/storage";
+import { createContext, useContext, useEffect, useState } from "react";
+import { api } from "../lib/api";
 
 const AuthContext = createContext(null);
 
 export function AuthProvider({ children }) {
-  const [user, setUser] = useState(() => {
-    const stored = storage.getCurrentUser();
-    if (stored) return stored;
+  const [user, setUser] = useState(null);
+  const [loading, setLoading] = useState(true);
 
-    // автологин демо-пользователя при первом открытии
-    const demo = storage.findUser("demo@example.com");
-    if (demo) {
-      const safe = { name: demo.name, email: demo.email };
-      storage.setCurrentUser(safe);
-      return safe;
-    }
-    return null;
-  });
+  useEffect(() => {
+    let mounted = true;
+    api
+      .me()
+      .then((data) => {
+        if (mounted) setUser(data.user || null);
+      })
+      .catch(() => {
+        if (mounted) setUser(null);
+      })
+      .finally(() => {
+        if (mounted) setLoading(false);
+      });
+    return () => {
+      mounted = false;
+    };
+  }, []);
 
-  const login = (email, password) => {
-    const found = storage.findUser(email);
-    if (!found || found.password !== password) {
-      throw new Error("Неверный email или пароль");
-    }
-    const safe = { name: found.name, email: found.email };
-    storage.setCurrentUser(safe);
-    setUser(safe);
+  const login = async (email, password) => {
+    const data = await api.login({ email, password });
+    setUser(data.user);
+    return data.user;
   };
 
-  const register = (name, email, password) => {
-    if (storage.findUser(email)) {
-      throw new Error("Пользователь с таким email уже существует");
-    }
-    storage.saveUser({ name, email, password });
-    const safe = { name, email };
-    storage.setCurrentUser(safe);
-    setUser(safe);
+  const register = async (name, email, password) => {
+    const data = await api.register({ name, email, password });
+    setUser(data.user);
+    return data.user;
   };
 
-  const logout = () => {
-    storage.logout();
+  const logout = async () => {
+    await api.logout();
     setUser(null);
   };
 
   return (
-    <AuthContext.Provider value={{ user, login, register, logout }}>
+    <AuthContext.Provider value={{ user, loading, login, register, logout }}>
       {children}
     </AuthContext.Provider>
   );

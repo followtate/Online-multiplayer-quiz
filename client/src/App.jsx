@@ -6,10 +6,14 @@ import QuizPlayPage from "./pages/QuizPlayPage";
 import LoginPage from "./pages/LoginPage";
 import RegisterPage from "./pages/RegisterPage";
 import ProfilePage from "./pages/ProfilePage";
+import CreateQuizPage from "./pages/CreateQuizPage";
+import CreateRoomPage from "./pages/CreateRoomPage";
+import JoinRoomPage from "./pages/JoinRoomPage";
+import RoomPage from "./pages/RoomPage";
 import { useAuth } from "./context/AuthContext";
 
 function Layout() {
-  const { user, logout } = useAuth();
+  const { user, loading, logout } = useAuth();
   const navigate = useNavigate();
 
   return (
@@ -21,20 +25,21 @@ function Layout() {
           </Link>
           <nav className="nav">
             <Link to="/quizzes">Квизы</Link>
+            <Link to="/rooms/join">Войти в комнату</Link>
             {user ? (
               <>
                 <Link to="/profile">{user.name || user.email}</Link>
                 <button
                   className="btn"
-                  onClick={() => {
-                    logout();
+                  onClick={async () => {
+                    await logout();
                     navigate("/");
                   }}
                 >
                   Выйти
                 </button>
               </>
-            ) : (
+            ) : loading ? null : (
               <>
                 <Link to="/login">Войти</Link>
                 <Link to="/register" className="btn btn-primary">
@@ -58,8 +63,12 @@ export default function App() {
       <Route element={<Layout />}>
         <Route index element={<HomePage />} />
         <Route path="quizzes" element={<QuizzesPage />} />
+        <Route path="quizzes/new" element={<CreateQuizPage />} />
         <Route path="quizzes/:id" element={<QuizDetailPage />} />
         <Route path="quizzes/:id/play" element={<QuizPlayPage />} />
+        <Route path="rooms/new" element={<CreateRoomPage />} />
+        <Route path="rooms/join" element={<JoinRoomPage />} />
+        <Route path="rooms/:code" element={<RoomPage />} />
         <Route path="login" element={<LoginPage />} />
         <Route path="register" element={<RegisterPage />} />
         <Route path="profile" element={<ProfilePage />} />

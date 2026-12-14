@@ -8,15 +8,19 @@ export default function LoginPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+    setSubmitting(true);
     try {
-      login(email, password);
+      await login(email, password);
       navigate("/");
     } catch (err) {
       setError(err.message);
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -46,8 +50,12 @@ export default function LoginPage() {
           required
         />
       </div>
-      <button className="btn btn-primary mt-2" style={{ width: "100%" }}>
-        Войти
+      <button
+        className="btn btn-primary mt-2"
+        style={{ width: "100%" }}
+        disabled={submitting}
+      >
+        {submitting ? "Вход..." : "Войти"}
       </button>
       <p className="text-sm text-center mt-2">
         Нет аккаунта?{" "}

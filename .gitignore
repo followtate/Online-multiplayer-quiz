@@ -1,6 +1,29 @@
+# зависимости
 node_modules/
+client/node_modules/
+
+# сборка
 dist/
+client/dist/
+
+# env / секреты
 .env
-.env.local
+.env.*
+!.env.example
+
+# локальные конфиги БД (если вынесешь креды)
+server/api/lib/db.local.php
+
+# временные данные сида (не коммитим)
+server/sql/quizzes.json
+
+# логи и системное
 *.log
+npm-debug.log*
 .DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# локальные cookie/тестовые файлы
+cookies.txt

@@ -1,34 +1,57 @@
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import quizzes from "../data/quizzes.json";
+import { api } from "../lib/api";
 
 export default function QuizzesPage() {
+  const [quizzes, setQuizzes] = useState([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("Все");
   const [query, setQuery] = useState("");
 
-  // уникальные категории из данных
+  useEffect(() => {
+    let mounted = true;
+    api
+      .quizzes()
+      .then((data) => {
+        if (mounted) setQuizzes(data);
+      })
+      .catch((err) => {
+        if (mounted) setError(err.message);
+      })
+      .finally(() => {
+        if (mounted) setLoading(false);
+      });
+    return () => {
+      mounted = false;
+    };
+  }, []);
+
   const categories = useMemo(() => {
     const set = new Set(quizzes.map((q) => q.category).filter(Boolean));
     return ["Все", ...Array.from(set)];
-  }, []);
+  }, [quizzes]);
 
-  // фильтрация
   const filtered = useMemo(() => {
     return quizzes.filter((q) => {
       const matchesCategory =
         selectedCategory === "Все" || q.category === selectedCategory;
-      const matchesQuery = q.title
+      const matchesQuery = (q.title || "")
         .toLowerCase()
         .includes(query.toLowerCase().trim());
       return matchesCategory && matchesQuery;
     });
-  }, [selectedCategory, query]);
+  }, [quizzes, selectedCategory, query]);
 
   return (
     <div>
-      <h1 className="text-2xl font-bold mb-2">Все квизы</h1>
+      <div className="flex justify-between items-center mb-2">
+        <h1 className="text-2xl font-bold">Все квизы</h1>
+        <Link to="/quizzes/new" className="btn btn-primary">
+          + Создать квиз
+        </Link>
+      </div>
 
-      {/* Поиск + фильтры */}
       <div className="glass card mb-2">
         <input
           className="input"
@@ -51,41 +74,50 @@ export default function QuizzesPage() {
         </div>
       </div>
 
-      {/* Счётчик */}
-      <p className="text-sm text-secondary mb-2">
-        Найдено: {filtered.length} из {quizzes.length}
-      </p>
+      {loading && <div className="glass card text-center">Загрузка...</div>}
+      {error && <div className="error-box">{error}</div>}
 
-      {/* Сетка квизов */}
-      {filtered.length === 0 ? (
-        <div className="glass card text-center">
-          <p className="text-secondary">
-            Ничего не найдено. Попробуй другой запрос.
+      {!loading && !error && (
+        <>
+          <p className="text-sm text-secondary mb-2">
+            Найдено: {filtered.length} из {quizzes.length}
           </p>
-        </div>
-      ) : (
-        <div className="grid grid-cols-3 gap-2">
-          {filtered.map((quiz) => (
-            <Link
-              key={quiz.id}
-              to={`/quizzes/${quiz.id}`}
-              className="glass card"
-              style={{ textDecoration: "none" }}
-            >
-              <div className="flex justify-between items-center">
-                <h3 className="text-lg font-bold">{quiz.title}</h3>
-                <span className="text-sm text-secondary">{quiz.category}</span>
-              </div>
-              <p className="text-secondary text-sm mt-1">{quiz.description}</p>
-              <span
-                className="text-sm mt-2"
-                style={{ display: "inline-block" }}
-              >
-                {quiz.questions.length} вопросов
-              </span>
-            </Link>
-          ))}
-        </div>
+
+          {filtered.length === 0 ? (
+            <div className="glass card text-center">
+              <p className="text-secondary">
+                Ничего не найдено. Попробуй другой запрос.
+              </p>
+            </div>
+          ) : (
+            <div className="grid grid-cols-3 gap-2">
+              {filtered.map((quiz) => (
+                <Link
+                  key={quiz.id}
+                  to={`/quizzes/${quiz.id}`}
+                  className="glass card"
+                  style={{ textDecoration: "none" }}
+                >
+                  <div className="flex justify-between items-center">
+                    <h3 className="text-lg font-bold">{quiz.title}</h3>
+                    <span className="text-sm text-secondary">
+                      {quiz.category}
+                    </span>
+                  </div>
+                  <p className="text-secondary text-sm mt-1">
+                    {quiz.description}
+                  </p>
+                  <span
+                    className="text-sm mt-2"
+                    style={{ display: "inline-block" }}
+                  >
+                    {quiz.question_count} вопросов
+                  </span>
+                </Link>
+              ))}
+            </div>
+          )}
+        </>
       )}
     </div>
   );

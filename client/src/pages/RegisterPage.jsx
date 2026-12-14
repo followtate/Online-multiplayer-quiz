@@ -9,15 +9,19 @@ export default function RegisterPage() {
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
+  const [submitting, setSubmitting] = useState(false);
 
-  const handleSubmit = (e) => {
+  const handleSubmit = async (e) => {
     e.preventDefault();
     setError("");
+    setSubmitting(true);
     try {
-      register(name, email, password);
+      await register(name, email, password);
       navigate("/");
     } catch (err) {
       setError(err.message);
+    } finally {
+      setSubmitting(false);
     }
   };
 
@@ -35,6 +39,7 @@ export default function RegisterPage() {
           placeholder="Имя"
           value={name}
           onChange={(e) => setName(e.target.value)}
+          required
         />
         <input
           className="input"
@@ -54,12 +59,16 @@ export default function RegisterPage() {
           minLength={6}
         />
       </div>
-      <button className="btn btn-primary mt-2" style={{ width: "100%" }}>
-        Создать аккаунт
+      <button
+        className="btn btn-primary mt-2"
+        style={{ width: "100%" }}
+        disabled={submitting}
+      >
+        {submitting ? "Создание..." : "Создать аккаунт"}
       </button>
       <p className="text-sm text-center mt-2">
         Уже есть аккаунт?{" "}
-        <Link to="/login" style={{ color: "#a29bfe" }}>
+        <Link to="/login" style={{ color: "#6c5ce7" }}>
           Войти
         </Link>
       </p>
